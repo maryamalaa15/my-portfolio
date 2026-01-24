@@ -40,18 +40,23 @@ body{
 }
 .navbar .container{
   justify-content: center;
-  gap: 20%;
+  gap: 15%;
 }
 nav .navbar-brand{
-  font-size: 15px;
+  font-size: 18px;
   letter-spacing: 3px;
   font-weight: 600;
   color: var(--header-color);
 }
-nav .nav-item{
-  font-size: 12px;
-  font-weight: 300;
+nav ul li a {
+  font-size: 18px;
+  font-weight: 500;
 }
+nav ul li a:hover {
+  letter-spacing: 0.5px;
+}
+
+
 nav ul {
   gap: 20%;
 }
@@ -95,11 +100,11 @@ main .hero-image img{
 }
 
 #about{
-  margin-top: 15%;
+  margin-top: 2%;
 }
 #about .container h2{
   font-size: 4rem;
-  color: var(--secondry-color);
+  color: var(--header-color);
   font-weight: 600;
 }
 
@@ -108,7 +113,7 @@ main .hero-image img{
   font-size: 1.05rem;
   line-height: 1.9;
   color: var(--text-color);
-  margin-top: 7%;
+  margin-top: 3%;
 }
 .about-text span {
   display: block;
@@ -135,12 +140,9 @@ main .hero-image img{
   }
 }
 
-#experience {
-  margin-top: 5%;
-}
 #experience .container h2{
   font-size: 4rem;
-  color: var(--secondry-color);
+  color: var(--header-color);
   font-weight: 600;
   letter-spacing: 2px;
 }
@@ -162,28 +164,28 @@ main .hero-image img{
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
-#work h2{
+#projects h2{
   font-size: 4rem;
-  color: var(--secondry-color);
+  color: var(--header-color);
   font-weight: 600;
 }
-#work .container .cards{
+#projects .container .cards{
   display: flex;
   justify-content: center;
   gap: 20%;
   margin-left: -5%;
 }
-#work .container .cards .card{
+#projects .container .cards .card{
   width: 25rem;
   background-color: transparent;
   border: transparent;
   transition: transform 0.3s, box-shadow 0.3s;
 }
-#work .container .cards .card img{
+#projects .container .cards .card img{
   width: 23.5rem;
   height: 15rem;
 }
-#work .container .cards .card .card-body{
+#projects .container .cards .card .card-body{
   background-color: white;
   width: 26rem;
   margin-left: -20px;
@@ -191,19 +193,19 @@ main .hero-image img{
   text-align: center;
   color: var(--text-color);
 }
-#work .container .cards .card .card-body h5{
+#projects .container .cards .card .card-body h5{
   color: var(--header-color);
 }
-#work .container .cards .card .card-body a{
+#projects .container .cards .card .card-body a{
   background-color: var(--secondry-color);
   color: var(--text-color);
   border: transparent;
 }
-#work .container .cards .card .card-body a:hover{
+#projects .container .cards .card .card-body a:hover{
   background-color: #d6c400;
 }
 
-#work .card:hover {
+#projects .card:hover {
   transform: scale(1.05);
 }
 .card .btn {
@@ -215,7 +217,7 @@ main .hero-image img{
 }
 #contact .container h2{
   font-size: 4rem;
-  color: var(--secondry-color);
+  color: var(--header-color);
   font-weight: 600;
 }
 #contact .row img{
